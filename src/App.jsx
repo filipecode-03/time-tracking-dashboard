@@ -47,7 +47,7 @@ function App() {
 
 
   return (
-    <div className='text-white font-["Rubik"] bg-[#0D1323] min-h-screen p-8 pt-20 lg:pt-40
+    <div className='text-white font-["Rubik"] bg-[#0D1323] min-h-screen p-8 pt-20 lg:pt-30
 grid grid-cols-1 lg:grid-cols-4 gap-8 items-start lg:px-40'>
       <nav className='bg-[#1D204B] rounded-2xl lg:col-span-1'>
         <div className='bg-[#5746EA] justify-center flex lg:flex-col gap-4 py-6 lg:p-8 lg:pb-13 items-center lg:items-start rounded-2xl'>
